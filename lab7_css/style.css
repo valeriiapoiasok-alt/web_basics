@@ -1,0 +1,32 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+.addresses-wrapper{
+    padding: 20px;
+}
+
+.address__icon{
+    width: 70px;
+}
+
+.address__status{
+    width: 32px;
+}
+.address__header{
+
+}
+
+.address__delete-btn{
+
+}
+
+.address{
+    box-shadow: 3px 3px 10px rgba(0,0,0,0.3);
+    padding: 40px 20px;
+    border-radius: 10px;
+    font-style: normal;
+    background-color: #FFE4C4;
+}
