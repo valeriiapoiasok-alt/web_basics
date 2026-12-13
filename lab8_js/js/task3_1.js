@@ -1,8 +1,8 @@
   (function () {
     // ===== УНАРНІ =====
-    var x = 5;
+    var x = 7;
     var negative = -x;          
-    var toNumber = +"42";       
+    var toNumber = +"45";       
     var flag = true;
     var notFlag = !flag;        
     var typeOfX = typeof x;     
@@ -10,9 +10,9 @@
     counter++;                 
 
     // ===== БІНАРНІ =====
-    var sum = 7 + 3;            
-    var rest = 10 % 3;          
-    var power = 2 ** 3;         
+    var sum = 10 + 3;            
+    var rest = 9 % 3;          
+    var power = 1 ** 5;         
     var looseEq = 5 == "5";     
     var strictEq = 5 === "5";   
     var andResult = true && false; 
@@ -26,13 +26,13 @@
     // ===== ВИВЕДЕННЯ НА СТОРІНКУ =====
     var results = [
       "Унарний мінус: -x = " + negative,
-      "Унарний плюс: +\"42\" = " + toNumber,
+      "Унарний плюс: +\"45\" = " + toNumber,
       "Унарне НЕ: !flag = " + notFlag,
       "typeof x = " + typeOfX,
       "Інкремент: counter++ = " + counter,
-      "Додавання: 7 + 3 = " + sum,
-      "Остача: 10 % 3 = " + rest,
-      "Степінь: 2 ** 3 = " + power,
+      "Додавання: 10 + 3 = " + sum,
+      "Остача: 9 % 3 = " + rest,
+      "Степінь: 1 ** 5 = " + power,
       "Нестрога рівність: 5 == \"5\" → " + looseEq,
       "Строга рівність: 5 === \"5\" → " + strictEq,
       "Логічне І: true && false = " + andResult,
