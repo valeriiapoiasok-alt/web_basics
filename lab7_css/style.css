@@ -6,27 +6,37 @@
 
 .addresses-wrapper{
     padding: 20px;
+    overflow: hidden;
 }
 
 .address__icon{
     width: 70px;
 }
 
-.address__status{
-    width: 32px;
-}
-.address__header{
-
-}
-
-.address__delete-btn{
-
-}
+/* Checkpoint: початкова стадія */
 
 .address{
+    position: relative;
     box-shadow: 3px 3px 10px rgba(0,0,0,0.3);
     padding: 40px 20px;
     border-radius: 10px;
     font-style: normal;
-    background-color: #FFE4C4;
+    background-color: #FFE4C4;  
+}
+
+/* Checkpoint: Задано початковий чорновий стиль блоку адреси */
+
+.address__delete-btn {
+    background-color: #FF8E50;
+    color: white;
+    text-decoration: none;
+    font-size: 36px;
+    line-height: 20px;
+    padding: 10px;
+    font-weight: bold;
+    border-radius: 0 10px 10px;
+}
+
+.address__delete-btn:hover {
+    background-color: #FFD050;
 }
